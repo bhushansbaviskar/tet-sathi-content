@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T09:55:23.042Z",
+  "updated": "2026-12-10T10:06:44.579Z",
   "parts": {
     "notes": {
       "v": 1,
@@ -15,10 +15,10 @@
       "size": 55405
     },
     "notice": {
-      "v": 1,
+      "v": 2,
       "file": "notice.json",
-      "sha256": "419e4eb5257d1f693d8198fe2e223593b507640e979b768f72a6ef898016889c",
-      "size": 555
+      "sha256": "9a436ed320eca8c949066fc6ff8fb054546abece6b839bbc34db89dc8047e0ad",
+      "size": 689
     }
   }
 }
