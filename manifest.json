@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "updated": "2026-12-10T09:55:23.042Z",
+  "parts": {
+    "notes": {
+      "v": 1,
+      "file": "notes.json",
+      "sha256": "2434d95b6222c065de7b742794655fc8d78c0e5339cc8f55612fd02e25c0159a",
+      "size": 323751
+    },
+    "papers": {
+      "v": 1,
+      "file": "papers.json",
+      "sha256": "a8acaf8ac2b43e135a2607cd006ce49689c1bc485676be25a1cd6203504e8b10",
+      "size": 55405
+    },
+    "notice": {
+      "v": 1,
+      "file": "notice.json",
+      "sha256": "419e4eb5257d1f693d8198fe2e223593b507640e979b768f72a6ef898016889c",
+      "size": 555
+    }
+  }
+}
