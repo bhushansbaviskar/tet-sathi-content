@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T13:02:16.391Z",
+  "updated": "2026-12-14T13:24:38.667Z",
   "parts": {
     "notes": {
       "v": 1,
@@ -9,9 +9,9 @@
       "size": 323751
     },
     "papers": {
-      "v": 1,
+      "v": 2,
       "file": "papers.json",
-      "sha256": "a8acaf8ac2b43e135a2607cd006ce49689c1bc485676be25a1cd6203504e8b10",
+      "sha256": "71d73ec33503df0deed523b3c252f5ae3eecb92b92960f33c62c6709f856f199",
       "size": 55405
     },
     "notice": {
@@ -55,6 +55,42 @@
       "file": "q_2024_P2_Marathi_SS.json",
       "sha256": "29ca918111af97f367b96e1415ca87b4b90a7161ee6dbdf587f9ecbe280189b0",
       "size": 115156
+    },
+    "q_2025_P1_English": {
+      "v": 2,
+      "file": "q_2025_P1_English.json",
+      "sha256": "2caa4a809f7599c31bb6fc193d166ec45020165a9ab006c0f805887a692154c2",
+      "size": 298725
+    },
+    "q_2025_P1_Marathi": {
+      "v": 2,
+      "file": "q_2025_P1_Marathi.json",
+      "sha256": "7cf96881f923f377cca08185ea838cb5f1e3d560c96a3904b28908e56184259a",
+      "size": 298727
+    },
+    "q_2025_P2_English_MS": {
+      "v": 1,
+      "file": "q_2025_P2_English_MS.json",
+      "sha256": "ef80038be598804a70f08db50e21cfce94fa9894390f99ba110bcdf566457a8a",
+      "size": 192655
+    },
+    "q_2025_P2_English_SS": {
+      "v": 1,
+      "file": "q_2025_P2_English_SS.json",
+      "sha256": "6c568e7159b13ae2e96c57a96f02d25b99e1dd2fe359d7760ac16cc3362fd9a6",
+      "size": 112389
+    },
+    "q_2025_P2_Marathi_MS": {
+      "v": 1,
+      "file": "q_2025_P2_Marathi_MS.json",
+      "sha256": "fc40addb0d3b04712cabdff6d2df0bc0187511bd15b30f47a586d1210592d0b5",
+      "size": 193240
+    },
+    "q_2025_P2_Marathi_SS": {
+      "v": 1,
+      "file": "q_2025_P2_Marathi_SS.json",
+      "sha256": "e40967cb1d2805f8a500d13ab281a87a9dbfc31216a658954c2f7428da1fecfd",
+      "size": 112389
     }
   }
 }
