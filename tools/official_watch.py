@@ -81,6 +81,8 @@ def download(u):
 
 def main():
     mirror = sys.argv[sys.argv.index('--mirror') + 1] if '--mirror' in sys.argv else None
+    recheck = '--recheck' in sys.argv      # re-download files already fingerprinted (default: new files only)
+    msites = sys.argv[sys.argv.index('--sites') + 1].split(',') if '--sites' in sys.argv else None
     prev = {}
     if os.path.exists(OUT):
         try:
@@ -110,7 +112,7 @@ def main():
             if FOLLOW.match(u) and u not in seen_pages and site == 'ctet':
                 queue.append((site, u, 'papers' if 'question-paper' in u else 'notice-page'))
             is_file = bool(FILE.search(u))
-            if not is_file and section != 'home':
+            if not is_file and not (section == 'home' and re.search(r'result', u, re.I)):
                 continue
             it = found.get(u)
             if it:
@@ -123,6 +125,8 @@ def main():
                         'sha256': old.get('sha256'), 'size': old.get('size')}
     # Items not seen this run stay listed (marked gone) unless their whole site failed to load.
     for u, old in prev.items():
+        if not old.get('file') and not re.search(r'result', u, re.I):
+            continue
         if u not in found:
             o = dict(old)
             if sites.get(o['site'], {}).get('ok'):
@@ -131,7 +135,9 @@ def main():
     if mirror:
         os.makedirs(mirror, exist_ok=True)
         for it in found.values():
-            if not it.get('file') or it.get('gone'):
+            if not it.get('file') or it.get('gone') or (msites and it['site'] not in msites):
+                continue
+            if it.get('sha256') and not recheck:
                 continue
             if it['section'] not in ('papers', 'keys', 'notice-page', 'home', 'bulletin', 'advertisement', 'timetable', 'gr'):
                 continue

@@ -1,0 +1,39 @@
+# Reads the two official exam sites (mahatet.in, ctet.nic.in) every Tuesday and Friday at 09:00 IST,
+# updates official/notices.json, and keeps a fingerprinted copy of every newly listed CTET paper/key
+# in the "official-mirror" release (used by the question pipeline; the app always links to the official URL).
+name: official-watch
+on:
+  schedule:
+    - cron: '30 3 * * 2,5'
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-0zpawa]
+    paths: ['tools/official_watch.py', '.github/workflows/official-watch.yml', 'official/run-request']
+permissions:
+  contents: write
+concurrency: official-watch
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read official sites
+        run: python3 tools/official_watch.py --mirror mirror --sites ctet
+      - name: Store new official files in the mirror release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view official-mirror >/dev/null 2>&1 || gh release create official-mirror --title "Official file mirror" --notes "Byte-for-byte copies of files linked from ctet.nic.in, named by SHA-256. Source URLs: official/notices.json." --latest=false
+          have=$(gh release view official-mirror --json assets --jq '.assets[].name' || true)
+          for f in mirror/*; do
+            [ -e "$f" ] || continue
+            n=$(basename "$f")
+            echo "$have" | grep -qx "$n" || gh release upload official-mirror "$f"
+          done
+      - name: Commit notices
+        run: |
+          git config user.name "official-watch"
+          git config user.email "actions@users.noreply.github.com"
+          git add official/notices.json
+          git diff --cached --quiet || { git commit -m "official-watch: $(date -u +%F) [skip ci]"; git pull --rebase -q; git push; }
