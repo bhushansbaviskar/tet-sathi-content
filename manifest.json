@@ -1,24 +1,60 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T13:24:38.667Z",
+  "updated": "2026-12-16T14:08:36.405Z",
   "parts": {
     "notes": {
-      "v": 1,
+      "v": 2,
       "file": "notes.json",
-      "sha256": "2434d95b6222c065de7b742794655fc8d78c0e5339cc8f55612fd02e25c0159a",
-      "size": 323751
+      "sha256": "76f9361e3349dac5c12ced89bb4901a90e4b0722e33ef86d2edce11fb82b8592",
+      "size": 326692
     },
     "papers": {
-      "v": 2,
+      "v": 3,
       "file": "papers.json",
-      "sha256": "71d73ec33503df0deed523b3c252f5ae3eecb92b92960f33c62c6709f856f199",
-      "size": 55405
+      "sha256": "87fc5db0847833b0fd1c701389cb7936ea2aee68dcb38c5a8f8136788c00d710",
+      "size": 56685
+    },
+    "papers2": {
+      "v": 1,
+      "file": "papers2.json",
+      "sha256": "d0a74499e150b15b9e9c85cc52c024a46af64815cbf8ef377676722e686286f6",
+      "size": 65066
     },
     "notice": {
-      "v": 2,
+      "v": 3,
       "file": "notice.json",
-      "sha256": "9a436ed320eca8c949066fc6ff8fb054546abece6b839bbc34db89dc8047e0ad",
-      "size": 689
+      "sha256": "6aa72885f4ae305df4031923b9621d631ff5ae95e13e0b058a607cc8a2e3cc09",
+      "size": 1475
+    },
+    "ctet": {
+      "v": 1,
+      "file": "ctet.json",
+      "sha256": "2934b4ea3f724d59d8e60bcd66b272e1ef1df6591f98b68031123ceab86b3610",
+      "size": 7316
+    },
+    "q_2013_P1_Marathi": {
+      "v": 1,
+      "file": "q_2013_P1_Marathi.json",
+      "sha256": "7ab34441a06f29e22f57df550b171e7fc6200fe8106b066a21366ade3e985f55",
+      "size": 289816
+    },
+    "q_2016_P1_Marathi": {
+      "v": 1,
+      "file": "q_2016_P1_Marathi.json",
+      "sha256": "d8e15bcff672254d578b29b9996e561cad61fd064c24768ef21eb67e9aac69eb",
+      "size": 307665
+    },
+    "q_2017_P1_Marathi": {
+      "v": 1,
+      "file": "q_2017_P1_Marathi.json",
+      "sha256": "0927ae742ec2f0a700195d080c4495bd20e34cbe291869017b4183a26579dc0c",
+      "size": 231542
+    },
+    "q_2021_P1_Marathi": {
+      "v": 1,
+      "file": "q_2021_P1_Marathi.json",
+      "sha256": "76e3a01568b597860b5d8c6a6b62811c6ae000bd872805e0322377a556ab862b",
+      "size": 192702
     },
     "q_2024_P1_English": {
       "v": 1,
@@ -91,6 +127,24 @@
       "file": "q_2025_P2_Marathi_SS.json",
       "sha256": "e40967cb1d2805f8a500d13ab281a87a9dbfc31216a658954c2f7428da1fecfd",
       "size": 112389
+    },
+    "q_CTET_2026_P1_S": {
+      "v": 1,
+      "file": "q_CTET_2026_P1_S.json",
+      "sha256": "dc245d9dd9033dd3432291976fd8dd0bb6c0544f85cc281c6faf2d90b16ec0e5",
+      "size": 52795
+    },
+    "q_CTET_2026_P2_W_MS": {
+      "v": 1,
+      "file": "q_CTET_2026_P2_W_MS.json",
+      "sha256": "51be95cf933d9c6b50246f163a9eb280fb1636f0e9f37b28ced7c042e9624813",
+      "size": 59124
+    },
+    "q_CTET_2026_P2_W_SS": {
+      "v": 1,
+      "file": "q_CTET_2026_P2_W_SS.json",
+      "sha256": "a0b61d6578aec738179deb23b2e6af0a59a8f73086c22aa20999126aebf29828",
+      "size": 59426
     }
   }
 }
